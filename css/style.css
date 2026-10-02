@@ -134,3 +134,38 @@ body {
     font-size: 14px;
     margin-top: 10px;
 }
+
+/* Responsivo: abaixo de 720px o conteúdo e a barra lateral viram uma coluna só */
+@media (max-width: 720px) {
+    #content {
+        flex-direction: column;
+        max-width: 94%;
+    }
+
+    #posts,
+    #right-side {
+        width: 100%;
+    }
+
+    #logo h1 {
+        font-size: 28px;
+    }
+
+    /* Links do menu com área de toque maior e quebra de linha em telas estreitas */
+    #menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 4px 8px;
+        padding: 0 10px;
+    }
+
+    #menu a {
+        margin: 0;
+        padding: 8px 10px;
+    }
+
+    .post {
+        padding: 16px;
+    }
+}
